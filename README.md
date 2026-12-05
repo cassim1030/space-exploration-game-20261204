@@ -1,8 +1,8 @@
 # STARLIGHT DRIFT — a survey of the far reaches
 
-[![make.fun](https://make.fun/badge/competition/best-space-exploration-game-20261204-1200.svg)](https://make.fun/c/best-space-exploration-game-20261204-1200)
-[![make.fun](https://make.fun/badge/entry/best-space-exploration-game-20261204-1200.svg)](https://make.fun/c/best-space-exploration-game-20261204-1200)
-[![make.fun](https://make.fun/badge/submission/best-space-exploration-game-20261204-1200.svg)](https://make.fun/c/best-space-exploration-game-20261204-1200)
+[![make.fun](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/c/best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/cassim1030/space-exploration-game-20261204/rank.svg)](https://make.fun/c/best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/cassim1030/space-exploration-game-20261204/reward.svg)](https://make.fun/c/best-space-exploration-game-20261204-1200)
 
 A complete, original space exploration game for the make.fun bounty
 **best-space-exploration-game-20261204-1200** — "Make the best space
